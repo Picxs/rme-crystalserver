@@ -444,6 +444,7 @@
 	<npc name="Gnomus" looktype="493" lookitem="0" lookaddon="0" lookhead="67" lookbody="67" looklegs="67" lookfeet="76" />
 	<npc name="Gnomux" looktype="493" lookitem="0" lookaddon="0" lookhead="12" lookbody="82" looklegs="39" lookfeet="114" />
 	<npc name="Golem Guardian" looktype="326" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+	<npc name="Golem Servant" looktype="304" />
 	<npc name="Gordon" looktype="128" lookitem="0" lookaddon="0" lookhead="114" lookbody="36" looklegs="116" lookfeet="76" />
 	<npc name="Gorn" looktype="129" lookitem="0" lookaddon="0" lookhead="58" lookbody="68" looklegs="101" lookfeet="95" />
 	<npc name="Graham" looktype="131" lookitem="0" lookaddon="0" lookhead="97" lookbody="0" looklegs="60" lookfeet="78" />
