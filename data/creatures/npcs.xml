@@ -80,9 +80,11 @@
 	<npc name="An Idol" looktype="0" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="An Imprisoned Goblin" looktype="61" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="An Old Dragonlord" looktype="39" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+	<npc name="An Ominous Bat" looktype="122" />
 	<npc name="An Orc Guard" looktype="7" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="An Orchish Ancestor Spirit" looktype="1268" lookhead="82" lookbody="82" looklegs="82" lookfeet="82" />
 	<npc name="Anaztassja Moroia" looktype="312" />
+	<npc name="Anaztassja Moroia Init" looktype="312" />
 	<npc name="Anderson" looktype="129" lookitem="0" lookaddon="0" lookhead="79" lookbody="113" looklegs="105" lookfeet="86" />
 	<npc name="Andrew Lyze" looktype="130" lookitem="0" lookaddon="0" lookhead="81" lookbody="21" looklegs="54" lookfeet="94" />
 	<npc name="Anerui" looktype="63" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
@@ -110,6 +112,7 @@
 	<npc name="Asrak" looktype="29" lookitem="0" lookaddon="0" lookhead="10" lookbody="20" looklegs="30" lookfeet="40" />
 	<npc name="Asralius" looktype="194" lookitem="0" lookaddon="0" lookhead="114" lookbody="85" looklegs="113" lookfeet="114" />
 	<npc name="Atrad" looktype="152" lookitem="0" lookaddon="0" lookhead="77" lookbody="113" looklegs="132" lookfeet="94" />
+	<npc name="Atui" looktype="533" lookbody="95" looklegs="119" />
 	<npc name="Atur" looktype="1200" lookitem="0" lookaddon="0" lookhead="114" lookbody="78" looklegs="0" lookfeet="3" />
 	<npc name="Augustin" looktype="1316" lookhead="57" lookbody="38" looklegs="21" lookfeet="21" />
 	<npc name="Aurelia" looktype="1246" lookaddons="1" lookhead="77" lookbody="86" looklegs="94" lookfeet="60" />
@@ -162,6 +165,7 @@
 	<npc name="Bradford" looktype="128" lookitem="0" lookaddon="0" lookhead="38" lookbody="93" looklegs="82" lookfeet="116" />
 	<npc name="Brasith" looktype="159" lookitem="0" lookaddon="0" lookhead="41" lookbody="94" looklegs="97" lookfeet="76" />
 	<npc name="Brengus" looktype="132" lookitem="0" lookaddon="0" lookhead="79" lookbody="76" looklegs="76" lookfeet="114" />
+	<npc name="Brewmaster Bhaan" looktype="132" lookhead="57" lookbody="113" looklegs="95" lookfeet="115" />
 	<npc name="Brewster" looktype="128" lookitem="0" lookaddon="0" lookhead="57" lookbody="131" looklegs="132" lookfeet="114" />
 	<npc name="Briasol" looktype="159" lookitem="0" lookaddon="0" lookhead="3" lookbody="86" looklegs="87" lookfeet="76" />
 	<npc name="Bright Percht Sleigh" looktype="1164" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
@@ -187,7 +191,9 @@
 	<npc name="Captain Bluebear" looktype="129" lookitem="0" lookaddon="0" lookhead="19" lookbody="69" looklegs="125" lookfeet="50" />
 	<npc name="Captain Breezelda" looktype="142" lookitem="0" lookaddon="0" lookhead="97" lookbody="23" looklegs="28" lookfeet="76" />
 	<npc name="Captain Chelop" looktype="289" lookitem="0" lookaddon="0" lookhead="2" lookbody="67" looklegs="39" lookfeet="76" />
+	<npc name="Captain Coohan" looktype="1378" lookhead="57" lookbody="121" looklegs="132" lookfeet="127" />
 	<npc name="Captain Cookie" looktype="96" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+	<npc name="Captain Corsarah" looktype="151" lookaddons="1" lookhead="40" lookbody="79" looklegs="100" lookfeet="114" />
 	<npc name="Captain Dreadnought" looktype="155" lookitem="0" lookaddon="0" lookhead="96" lookbody="0" looklegs="78" lookfeet="96" />
 	<npc name="Captain Fearless" looktype="129" lookitem="0" lookaddon="0" lookhead="19" lookbody="113" looklegs="95" lookfeet="115" />
 	<npc name="Captain Greyhound" looktype="129" lookitem="0" lookaddon="0" lookhead="96" lookbody="113" looklegs="95" lookfeet="115" />
@@ -277,15 +283,18 @@
 	<npc name="Dario" looktype="159" lookitem="0" lookaddon="0" lookhead="3" lookbody="58" looklegs="41" lookfeet="115" />
 	<npc name="Dark Percht Sleigh" looktype="1165" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Dark Rodo" looktype="133" lookaddons="1" lookbody="86" lookfeet="38" />
+	<npc name="Death" looktype="33" />
 	<npc name="Dedoras" looktype="146" lookitem="0" lookaddon="0" lookhead="76" lookbody="57" looklegs="78" lookfeet="77" />
 	<npc name="Demon Skeleton" looktype="37" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Demonguard" looktype="131" lookitem="0" lookaddon="0" lookhead="97" lookbody="94" looklegs="94" lookfeet="94" />
 	<npc name="Denominator" looktype="0" lookitem="2025" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Dermot" looktype="129" lookitem="0" lookaddon="0" lookhead="57" lookbody="49" looklegs="19" lookfeet="95" />
+	<npc name="Dhira" looktype="1539" lookhead="114" lookbody="96" looklegs="21" lookfeet="115" />
 	<npc name="Digger" looktype="9" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Dixi" looktype="136" lookitem="0" lookaddon="0" lookhead="96" lookbody="99" looklegs="76" lookfeet="115" />
 	<npc name="Djema" looktype="136" lookitem="0" lookaddon="0" lookhead="77" lookbody="8" looklegs="86" lookfeet="115" />
 	<npc name="Doctor Gnomedix" looktype="493" lookitem="0" lookaddon="0" lookhead="85" lookbody="85" looklegs="85" lookfeet="85" />
+	<npc name="Doctor Marrow" looktype="1611" lookhead="57" lookfeet="95" />
 	<npc name="Donald Mcronald" looktype="128" lookitem="0" lookaddon="0" lookhead="22" lookbody="94" looklegs="79" lookfeet="117" />
 	<npc name="Dorbin" looktype="128" lookitem="0" lookaddon="0" lookhead="95" lookbody="61" looklegs="39" lookfeet="115" />
 	<npc name="Dorian" looktype="151" lookitem="0" lookaddon="0" lookhead="22" lookbody="58" looklegs="77" lookfeet="21" />
@@ -300,6 +309,7 @@
 	<npc name="Drog" looktype="160" lookitem="0" lookaddon="0" lookhead="114" lookbody="39" looklegs="119" lookfeet="113" />
 	<npc name="Dronk" looktype="130" lookitem="0" lookaddon="0" lookhead="9" lookbody="85" looklegs="9" lookfeet="85" />
 	<npc name="Druid Yandur" looktype="140" lookitem="0" lookaddon="0" lookhead="60" lookbody="24" looklegs="38" lookfeet="0" />
+	<npc name="Drunken Sailor" looktype="128" lookhead="95" lookbody="95" looklegs="95" lookfeet="95" />
 	<npc name="Drystan Wildweed" looktype="144" lookitem="0" lookaddon="0" lookhead="79" lookbody="62" looklegs="97" lookfeet="118" />
 	<npc name="Dufi" looktype="128" lookaddons="2" />
 	<npc name="Dukosch" looktype="70" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
@@ -322,6 +332,7 @@
 	<npc name="Elane" looktype="137" lookitem="0" lookaddon="0" lookhead="96" lookbody="101" looklegs="120" lookfeet="120" />
 	<npc name="Elathriel" looktype="64" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Elbert" looktype="153" lookitem="0" lookaddon="0" lookhead="58" lookbody="119" looklegs="120" lookfeet="121" />
+	<npc name="Eldoran the Ambitious" looktype="1900" lookhead="76" lookbody="20" looklegs="114" lookfeet="37" />
 	<npc name="Eleonore" looktype="140" lookitem="0" lookaddon="0" lookhead="114" lookbody="66" looklegs="34" lookfeet="53" />
 	<npc name="Elf Guard" looktype="63" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Elgar" looktype="160" lookitem="0" lookaddon="0" lookhead="77" lookbody="113" looklegs="116" lookfeet="95" />
@@ -349,6 +360,7 @@
 	<npc name="Ethan" looktype="153" lookitem="0" lookaddon="0" lookhead="19" lookbody="41" looklegs="60" lookfeet="41" />
 	<npc name="Etzel" looktype="66" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Eustacio" looktype="471" lookitem="0" lookaddon="2" lookhead="97" lookbody="110" looklegs="71" lookfeet="116" />
+	<npc name="Eustacios Spy Rat" looktype="1346" lookaddons="3" lookhead="114" lookbody="95" looklegs="114" lookfeet="117" />
 	<npc name="Eva" looktype="136" lookitem="0" lookaddon="0" lookhead="96" lookbody="98" looklegs="95" lookfeet="0" />
 	<npc name="Evan" looktype="132" lookitem="0" lookaddon="0" lookhead="115" lookbody="107" looklegs="63" lookfeet="114" />
 	<npc name="Evrard" looktype="128" lookhead="117" lookbody="129" looklegs="117" lookfeet="114" />
@@ -367,12 +379,14 @@
 	<npc name="Fenech" looktype="132" lookitem="0" lookaddon="0" lookhead="76" lookbody="40" looklegs="49" lookfeet="117" />
 	<npc name="Fergus" looktype="128" lookitem="0" lookaddon="0" lookhead="19" lookbody="36" looklegs="116" lookfeet="95" />
 	<npc name="Ferks" looktype="128" lookitem="0" lookaddon="0" lookhead="59" lookbody="71" looklegs="119" lookfeet="116" />
+	<npc name="Fernlor" looktype="1642" lookhead="57" lookbody="132" looklegs="98" lookfeet="124" />
 	<npc name="Ferryman Kamil" looktype="132" lookitem="0" lookaddon="0" lookhead="0" lookbody="71" looklegs="76" lookfeet="115" />
 	<npc name="Ferryman Kamil (Meluna)" looktype="132" lookitem="0" lookaddon="0" lookhead="0" lookbody="71" looklegs="76" lookfeet="115" />
 	<npc name="Ferus" looktype="66" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Fillias" looktype="130" lookitem="0" lookaddon="0" lookhead="59" lookbody="57" looklegs="49" lookfeet="95" />
 	<npc name="Finarfin" looktype="63" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Fiona" looktype="137" lookitem="0" lookaddon="0" lookhead="115" lookbody="100" looklegs="95" lookfeet="38" />
+	<npc name="Fitzduncan" looktype="132" lookhead="78" lookbody="97" looklegs="116" lookfeet="115" />
 	<npc name="Fitzmaurice" looktype="1316" lookaddons="1" lookhead="129" lookbody="114" looklegs="114" lookfeet="114" />
 	<npc name="Flavius" looktype="132" lookaddons="1" lookhead="39" lookbody="44" looklegs="49" lookfeet="76" />
 	<npc name="Flickering Soul" looktype="1219" lookitem="0" lookaddon="0" lookhead="6" lookbody="26" looklegs="26" lookfeet="6" />
@@ -390,6 +404,7 @@
 	<npc name="Frosty" looktype="1159" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Fynn" looktype="251" lookitem="0" lookaddon="0" lookhead="79" lookbody="116" looklegs="116" lookfeet="116" />
 	<npc name="Fyodor" looktype="132" lookitem="0" lookaddon="0" lookhead="40" lookbody="114" looklegs="60" lookfeet="78" />
+	<npc name="G'Ezkho" looktype="115" />
 	<npc name="Gabel" looktype="80" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Gail" looktype="140" lookitem="0" lookaddon="0" lookhead="77" lookbody="82" looklegs="71" lookfeet="114" />
 	<npc name="Galuna" looktype="137" lookitem="0" lookaddon="0" lookhead="40" lookbody="96" looklegs="95" lookfeet="96" />
@@ -407,6 +422,7 @@
 	<npc name="Ghorza" looktype="859" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Ghost Of A Priest" looktype="355" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Ghostly Wolf" looktype="730" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+	<npc name="Ghouliver" looktype="18" />
 	<npc name="Giri" lookType="1539" lookHead="5" lookBody="61" lookLegs="10" lookFeet="0" lookAddons="0" lookMount="0" />
 	<npc name="Gladys" looktype="148" lookitem="0" lookaddon="0" lookhead="57" lookbody="94" looklegs="78" lookfeet="114" />
 	<npc name="Gnomad" looktype="493" lookitem="0" lookaddon="0" lookhead="78" lookbody="94" looklegs="94" lookfeet="114" />
@@ -443,6 +459,7 @@
 	<npc name="Gnomole" looktype="493" lookitem="0" lookaddon="0" lookhead="95" lookbody="57" looklegs="57" lookfeet="114" />
 	<npc name="Gnomus" looktype="493" lookitem="0" lookaddon="0" lookhead="67" lookbody="67" looklegs="67" lookfeet="76" />
 	<npc name="Gnomux" looktype="493" lookitem="0" lookaddon="0" lookhead="12" lookbody="82" looklegs="39" lookfeet="114" />
+	<npc name="Goldro" looktype="160" lookhead="39" lookbody="79" looklegs="97" lookfeet="98" />
 	<npc name="Golem Guardian" looktype="326" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Golem Servant" looktype="304" />
 	<npc name="Gordon" looktype="128" lookitem="0" lookaddon="0" lookhead="114" lookbody="36" looklegs="116" lookfeet="76" />
@@ -458,7 +475,9 @@
 	<npc name="Grubokk" looktype="857" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Grumpy Stone" looktype="0" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Guard Bazaya" looktype="1200" lookitem="0" lookaddon="0" lookhead="76" lookbody="0" looklegs="3" lookfeet="105" />
+	<npc name="Guard Captain Hartford" looktype="1900" lookhead="76" lookbody="20" looklegs="114" lookfeet="37" />
 	<npc name="Guard Inurta" looktype="1199" lookitem="0" lookaddon="0" lookhead="114" lookbody="29" looklegs="68" lookfeet="78" />
+	<npc name="Guard Post" looktype="131" lookhead="78" lookbody="52" looklegs="94" lookfeet="116" />
 	<npc name="Guard Saros" looktype="25" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Guard Senet" looktype="1200" lookitem="0" lookaddon="0" lookhead="76" lookbody="0" looklegs="3" lookfeet="105" />
 	<npc name="Guardian Of The Deep Seas" looktype="383" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
@@ -476,6 +495,7 @@
 	<npc name="Guide Thelandil" looktype="159" lookitem="0" lookaddon="0" lookhead="78" lookbody="80" looklegs="101" lookfeet="96" />
 	<npc name="Guide Tiko" looktype="133" lookitem="0" lookaddon="0" lookhead="96" lookbody="78" looklegs="101" lookfeet="116" />
 	<npc name="Gundralph" looktype="9" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+	<npc name="Gunther" looktype="128" lookhead="39" lookbody="98" looklegs="123" lookfeet="68" />
 	<npc name="Gurbasch" looktype="66" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Gustavo, The Guard" looktype="134" lookhead="95" looklegs="96" lookfeet="116" />
 	<npc name="H.L." looktype="131" lookitem="0" lookaddon="0" lookhead="31" lookbody="114" looklegs="19" lookfeet="114" />
@@ -553,6 +573,7 @@
 	<npc name="Jamesfrancis" looktype="574" lookitem="0" lookaddon="0" lookhead="96" lookbody="57" looklegs="38" lookfeet="76" />
 	<npc name="Janz" looktype="143" lookitem="0" lookaddon="0" lookhead="58" lookbody="119" looklegs="118" lookfeet="120" />
 	<npc name="Jason" looktype="134" lookitem="0" lookaddon="0" lookhead="39" lookbody="86" looklegs="126" lookfeet="95" />
+	<npc name="Javala" looktype="1068" lookhead="114" lookbody="97" looklegs="114" lookfeet="94" />
 	<npc name="Jean Claude" looktype="131" lookitem="0" lookaddon="0" lookhead="113" lookbody="113" looklegs="113" lookfeet="115" />
 	<npc name="Jean Pierre" looktype="104" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Jefrey" looktype="132" lookitem="0" lookaddon="0" lookhead="95" lookbody="63" looklegs="38" lookfeet="82" />
@@ -601,6 +622,7 @@
 	<npc name="Kromrek" looktype="131" lookitem="0" lookaddon="0" lookhead="104" lookbody="104" looklegs="104" lookfeet="104" />
 	<npc name="Kroox" looktype="160" lookitem="0" lookaddon="0" lookhead="0" lookbody="120" looklegs="82" lookfeet="95" />
 	<npc name="Kulag, The Guard" looktype="131" lookitem="0" lookaddon="0" lookhead="0" lookbody="19" looklegs="19" lookfeet="19" />
+	<npc name="Lai" looktype="1817" lookaddons="2" lookhead="98" lookbody="57" looklegs="117" lookfeet="132" />
 	<npc name="Lailene" looktype="279" lookitem="0" lookaddon="0" lookhead="114" lookbody="94" looklegs="113" lookfeet="114" />
 	<npc name="Lara" looktype="136" lookaddons="3" lookhead="40" lookbody="37" looklegs="116" lookfeet="95" />
 	<npc name="Lardoc Bashsmite" looktype="160" lookitem="0" lookaddon="0" lookhead="57" lookbody="47" looklegs="47" lookfeet="76" />
@@ -618,6 +640,7 @@
 	<npc name="Lesh the Seer" looktype="154" lookaddons="3" lookhead="114" lookbody="129" looklegs="116" lookfeet="79" />
 	<npc name="Lesser Messenger Of Heaven" looktype="714" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Liane" looktype="136" lookitem="0" lookaddon="0" lookhead="77" lookbody="98" looklegs="79" lookfeet="114" />
+	<npc name="Lieutenant Harlan" looktype="1900" lookhead="57" lookbody="22" looklegs="114" lookfeet="21" />
 	<npc name="Lightfoot" looktype="32" lookitem="0" lookaddon="0" lookhead="20" lookbody="30" looklegs="40" lookfeet="50" />
 	<npc name="Lily" looktype="138" lookitem="0" lookaddon="0" lookhead="78" lookbody="101" looklegs="86" lookfeet="115" />
 	<npc name="Lisander" looktype="146" lookitem="0" lookaddon="0" lookhead="94" lookbody="100" looklegs="117" lookfeet="115" />
@@ -665,6 +688,7 @@
 	<npc name="Marvin" looktype="132" lookitem="0" lookaddon="0" lookhead="38" lookbody="109" looklegs="14" lookfeet="57" />
 	<npc name="Maryza" looktype="160" lookitem="0" lookaddon="0" lookhead="41" lookbody="51" looklegs="70" lookfeet="95" />
 	<npc name="Maun" looktype="289" lookitem="0" lookaddon="0" lookhead="38" lookbody="19" looklegs="21" lookfeet="20" />
+	<npc name="Mayor Pocaro" looktype="132" lookhead="57" lookbody="63" looklegs="124" lookfeet="70" />
 	<npc name="Mazarius" looktype="130" lookitem="0" lookaddon="0" lookhead="78" lookbody="76" looklegs="19" lookfeet="38" />
 	<npc name="Mehkesh" looktype="130" lookitem="0" lookaddon="0" lookhead="19" lookbody="92" looklegs="113" lookfeet="20" />
 	<npc name="Melchior" looktype="130" lookitem="0" lookaddon="0" lookhead="0" lookbody="25" looklegs="59" lookfeet="115" />
@@ -707,6 +731,7 @@
 	<npc name="Narsai" looktype="1199" lookitem="0" lookaddon="0" lookhead="114" lookbody="74" looklegs="10" lookfeet="79" />
 	<npc name="Navigator" looktype="463" lookitem="0" lookaddon="0" lookhead="94" lookbody="123" looklegs="116" lookfeet="123" />
 	<npc name="Neill" looktype="140" lookitem="0" lookaddon="0" lookhead="60" lookbody="24" looklegs="38" lookfeet="0" />
+	<npc name="Nekaret" looktype="65" />
 	<npc name="Nelliem" looktype="160" lookitem="0" lookaddon="0" lookhead="115" lookbody="100" looklegs="105" lookfeet="76" />
 	<npc name="Nelly" looktype="138" lookitem="0" lookaddon="0" lookhead="59" lookbody="5" looklegs="4" lookfeet="19" />
 	<npc name="Nemal" looktype="129" lookitem="0" lookaddon="0" lookhead="38" lookbody="116" looklegs="63" lookfeet="114" />
@@ -715,12 +740,14 @@
 	<npc name="Nicholas" looktype="132" lookitem="0" lookaddon="0" lookhead="2" lookbody="6" looklegs="95" lookfeet="2" />
 	<npc name="Nielson" looktype="129" lookitem="0" lookaddon="0" lookhead="114" lookbody="113" looklegs="68" lookfeet="67" />
 	<npc name="Nienna" looktype="159" lookitem="0" lookaddon="0" lookhead="78" lookbody="85" looklegs="58" lookfeet="76" />
+	<npc name="Nilavarna" looktype="1539" lookhead="57" lookbody="125" looklegs="95" lookfeet="69" />
 	<npc name="Nilsor" looktype="154" lookitem="0" lookaddon="0" lookhead="41" lookbody="116" looklegs="95" lookfeet="114" />
 	<npc name="Nimral" looktype="129" lookhead="114" lookbody="119" looklegs="114" lookfeet="114" />
 	<npc name="Nina" looktype="152" lookitem="0" lookaddon="0" lookhead="114" lookbody="95" looklegs="95" lookfeet="95" />
 	<npc name="Ninev" looktype="1199" lookitem="0" lookaddon="0" lookhead="114" lookbody="86" looklegs="68" lookfeet="9" />
 	<npc name="Ninos" looktype="1200" lookitem="0" lookaddon="0" lookhead="95" lookbody="86" looklegs="0" lookfeet="0" />
 	<npc name="Nipuna" lookType="1539" lookHead="10" lookBody="57" lookLegs="0" lookFeet="46" lookAddons="0" lookMount="0" />
+	<npc name="Niral" looktype="1648" lookaddons="2" lookhead="57" lookbody="95" looklegs="114" lookfeet="104" />
 	<npc name="Nokmir" looktype="160" lookitem="0" lookaddon="0" lookhead="57" lookbody="87" looklegs="59" lookfeet="114" />
 	<npc name="Nomad" looktype="143" lookitem="0" lookaddon="0" lookhead="115" lookbody="116" looklegs="59" lookfeet="116" />
 	<npc name="Nomadnpc" looktype="143" lookitem="0" lookaddon="0" lookhead="115" lookbody="116" looklegs="59" lookfeet="116" />
@@ -750,6 +777,8 @@
 	<npc name="Oldrak" looktype="57" lookitem="0" lookaddon="0" lookhead="115" lookbody="113" looklegs="31" lookfeet="38" />
 	<npc name="Oliver" looktype="131" lookitem="0" lookaddon="0" lookhead="58" lookbody="43" looklegs="38" lookfeet="76" />
 	<npc name="Olrik" looktype="128" lookitem="0" lookaddon="0" lookhead="115" lookbody="79" looklegs="117" lookfeet="76" />
+	<npc name="Om'Wake Naha" looktype="1378" lookbody="116" looklegs="117" lookfeet="96" />
+	<npc name="Omar" looktype="146" lookaddons="3" lookhead="37" lookbody="86" looklegs="77" lookfeet="75" />
 	<npc name="Omrabas" looktype="0" lookitem="3114" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Omur" looktype="146" lookitem="0" lookaddon="0" lookhead="95" lookbody="0" looklegs="6" lookfeet="116" />
 	<npc name="One-Eyed Joe" looktype="155" lookitem="0" lookaddon="0" lookhead="94" lookbody="114" looklegs="105" lookfeet="97" />
@@ -781,6 +810,8 @@
 	<npc name="Percybald" looktype="131" lookitem="0" lookaddon="0" lookhead="3" lookbody="21" looklegs="21" lookfeet="38" />
 	<npc name="Peremin" looktype="128" lookitem="0" lookaddon="0" lookhead="19" lookbody="86" looklegs="86" lookfeet="76" />
 	<npc name="Perod" looktype="128" lookitem="0" lookaddon="0" lookhead="39" lookbody="125" looklegs="29" lookfeet="114" />
+	<npc name="Pescadu" looktype="153" lookaddons="3" lookhead="76" lookbody="76" looklegs="116" lookfeet="95" />
+	<npc name="Petaloid" looktype="1760" />
 	<npc name="Peter" looktype="131" lookitem="0" lookaddon="0" lookhead="58" lookbody="43" looklegs="38" lookfeet="76" />
 	<npc name="Petros" looktype="128" lookitem="0" lookaddon="0" lookhead="79" lookbody="10" looklegs="127" lookfeet="127" />
 	<npc name="Phillip" looktype="128" lookitem="0" lookaddon="0" lookhead="116" lookbody="54" looklegs="68" lookfeet="76" />
@@ -803,6 +834,7 @@
 	<npc name="Quentin" looktype="57" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Quero" looktype="128" lookitem="0" lookaddon="0" lookhead="55" lookbody="30" looklegs="24" lookfeet="115" />
 	<npc name="Quill" looktype="1848" lookhead="78" lookbody="108" looklegs="39" lookfeet="114" />
+	<npc name="Ra'Clette" looktype="533" lookbody="114" looklegs="76" lookfeet="114" />
 	<npc name="Rabaz" looktype="130" lookitem="0" lookaddon="0" lookhead="39" lookbody="38" looklegs="1" lookfeet="1" />
 	<npc name="Rachel" looktype="136" lookitem="0" lookaddon="0" lookhead="58" lookbody="84" looklegs="86" lookfeet="114" />
 	<npc name="Raffael" looktype="140" lookitem="0" lookaddon="0" lookhead="60" lookbody="24" looklegs="38" lookfeet="0" />
@@ -815,6 +847,18 @@
 	<npc name="Rashid" looktype="146" lookitem="0" lookaddon="0" lookhead="100" lookbody="100" looklegs="119" lookfeet="115" />
 	<npc name="Rashid of Island" looktype="146" lookitem="0" lookaddon="0" lookhead="100" lookbody="100" looklegs="119" lookfeet="115" />
 	<npc name="Rata'Mari" looktype="21" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+	<npc name="Raubritter Battler" looktype="1900" lookhead="94" lookbody="19" looklegs="3" lookfeet="19" />
+	<npc name="Raubritter Chastener" looktype="1902" lookhead="94" lookbody="19" looklegs="21" lookfeet="78" />
+	<npc name="Raubritter Chastigator" looktype="1902" lookhead="94" lookbody="19" looklegs="21" lookfeet="78" />
+	<npc name="Raubritter Guard" looktype="1900" lookhead="94" lookbody="19" looklegs="3" lookfeet="19" />
+	<npc name="Raubritter Guardsman" looktype="1900" lookhead="94" lookbody="19" looklegs="3" lookfeet="19" />
+	<npc name="Raubritter Honour Guard" looktype="1902" lookhead="94" lookbody="19" looklegs="21" lookfeet="78" />
+	<npc name="Raubritter Patrol" looktype="1900" lookhead="94" lookbody="19" looklegs="3" lookfeet="19" />
+	<npc name="Raubritter Post" looktype="1900" lookhead="94" lookbody="19" looklegs="3" lookfeet="19" />
+	<npc name="Raubritter Purifier" looktype="1902" lookhead="94" lookbody="19" looklegs="21" lookfeet="78" />
+	<npc name="Raubritter Sentinel" looktype="1900" lookhead="94" lookbody="19" looklegs="3" lookfeet="19" />
+	<npc name="Raubritter Sentry" looktype="1900" lookhead="94" lookbody="19" looklegs="3" lookfeet="19" />
+	<npc name="Raubritter Thug" looktype="1900" lookhead="94" lookbody="19" looklegs="3" lookfeet="19" />
 	<npc name="Ray" looktype="128" lookitem="0" lookaddon="0" lookhead="19" lookbody="115" looklegs="126" lookfeet="58" />
 	<npc name="Raymond Striker" looktype="151" lookitem="0" lookaddon="0" lookhead="39" lookbody="77" looklegs="98" lookfeet="95" />
 	<npc name="Razan" looktype="146" lookitem="0" lookaddon="0" lookhead="19" lookbody="19" looklegs="9" lookfeet="58" />
@@ -860,6 +904,7 @@
 	<npc name="Sane Mage" looktype="394" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Santa Claus" looktype="160" lookitem="0" lookaddon="0" lookhead="0" lookbody="112" looklegs="93" lookfeet="95" />
 	<npc name="Santiago" looktype="151" lookitem="0" lookaddon="0" lookhead="38" lookbody="115" looklegs="87" lookfeet="114" />
+	<npc name="Saraki" looktype="1543" lookhead="114" lookbody="113" lookfeet="114" />
 	<npc name="Sarina" looktype="136" lookitem="0" lookaddon="0" lookhead="41" lookbody="72" looklegs="95" lookfeet="96" />
 	<npc name="Satsu" looktype="158" lookitem="0" lookaddon="0" lookhead="78" lookbody="96" looklegs="118" lookfeet="96" />
 	<npc name="Scott" looktype="131" lookitem="0" lookaddon="0" lookhead="75" lookbody="38" looklegs="77" lookfeet="116" />
@@ -868,6 +913,7 @@
 	<npc name="Scutty" looktype="160" lookitem="0" lookaddon="0" lookhead="76" lookbody="0" looklegs="19" lookfeet="114" />
 	<npc name="Sebastian" looktype="151" lookitem="0" lookaddon="0" lookhead="57" lookbody="52" looklegs="109" lookfeet="115" />
 	<npc name="Sebastian (Nargor)" looktype="151" lookitem="0" lookaddon="0" lookhead="57" lookbody="52" looklegs="109" lookfeet="115" />
+	<npc name="Second in Command Demeron" looktype="1900" lookhead="57" lookbody="22" looklegs="114" lookfeet="21" />
 	<npc name="Seller" looktype="134" lookaddons="3" lookhead="114" lookbody="113" looklegs="113" lookfeet="133" />
 	<npc name="Ser Tybald" looktype="134" lookitem="0" lookaddon="0" lookhead="97" lookbody="19" looklegs="60" lookfeet="115" />
 	<npc name="Serafin" looktype="129" lookitem="0" lookaddon="0" lookhead="96" lookbody="123" looklegs="86" lookfeet="98" />
@@ -878,6 +924,7 @@
 	<npc name="Shalmar" looktype="130" lookitem="0" lookaddon="0" lookhead="95" lookbody="7" looklegs="65" lookfeet="0" />
 	<npc name="Shanar" looktype="159" lookitem="0" lookaddon="0" lookhead="0" lookbody="94" looklegs="105" lookfeet="76" />
 	<npc name="Shanoya" looktype="140" lookitem="0" lookaddon="0" lookhead="60" lookbody="24" looklegs="38" lookfeet="0" />
+	<npc name="Sharai" looktype="1961" lookaddons="3" lookhead="19" looklegs="76" lookfeet="8" />
 	<npc name="Sharon" looktype="324" lookitem="0" lookaddon="0" lookhead="114" lookbody="103" looklegs="8" lookfeet="78" />
 	<npc name="Shauna" looktype="139" lookitem="0" lookaddon="0" lookhead="78" lookbody="95" looklegs="38" lookfeet="58" />
 	<npc name="Sherlock" looktype="151" lookaddons="3" lookhead="78" lookbody="51" looklegs="85" lookfeet="126" />
@@ -902,15 +949,19 @@
 	<npc name="Skeleton Guard" looktype="37" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Skip" looktype="217" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Skjaar" looktype="9" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+	<npc name="Skullfrost" looktype="991" />
 	<npc name="Smiley" looktype="37" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Snake Eye" looktype="73" lookitem="0" lookaddon="0" lookhead="20" lookbody="30" looklegs="40" lookfeet="50" />
+	<npc name="Sniff" looktype="1346" lookaddons="1" lookhead="114" lookbody="76" looklegs="95" lookfeet="132" />
 	<npc name="Soilance" looktype="128" lookitem="0" lookaddon="0" lookhead="79" lookbody="48" looklegs="57" lookfeet="76" />
 	<npc name="Sorcerer Estrella" looktype="149" lookitem="0" lookaddon="0" lookhead="59" lookbody="132" looklegs="94" lookfeet="114" />
 	<npc name="Spectulus" looktype="130" lookitem="0" lookaddon="0" lookhead="0" lookbody="77" looklegs="78" lookfeet="97" />
+	<npc name="Sprout Sentinel" looktype="1762" />
 	<npc name="Squeekquek" looktype="532" lookitem="0" lookaddon="0" lookhead="0" lookbody="113" looklegs="95" lookfeet="0" />
 	<npc name="Stan" looktype="12" lookitem="0" lookaddon="0" lookhead="94" lookbody="128" looklegs="81" lookfeet="128" />
 	<npc name="Sterling" looktype="151" lookaddons="3" lookhead="39" lookbody="25" looklegs="38" lookfeet="26" />
 	<npc name="Steven" looktype="133" lookaddons="1" lookhead="40" lookbody="9" looklegs="10" lookfeet="76" />
+	<npc name="Steward Volkmar" looktype="132" lookaddons="1" lookhead="78" lookbody="118" looklegs="97" lookfeet="115" />
 	<npc name="Storkus" looktype="69" lookitem="0" lookaddon="0" lookhead="57" lookbody="59" looklegs="118" lookfeet="114" />
 	<npc name="Strange Pipe" looktype="668" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Strange Pipe (1)" looktype="668" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
@@ -937,7 +988,9 @@
 	<npc name="Tanyt" looktype="1199" lookitem="0" lookaddon="0" lookhead="76" lookbody="0" looklegs="45" lookfeet="3" />
 	<npc name="Tarak (Inner)" looktype="153" lookitem="0" lookaddon="0" lookhead="115" lookbody="31" looklegs="66" lookfeet="97" />
 	<npc name="Tarak (Sunken)" looktype="153" lookitem="0" lookaddon="0" lookhead="115" lookbody="31" looklegs="66" lookfeet="97" />
+	<npc name="Tarisu" looktype="1539" lookhead="114" lookbody="124" looklegs="114" lookfeet="51" />
 	<npc name="Tarun" looktype="146" lookitem="0" lookaddon="0" lookhead="0" lookbody="67" looklegs="0" lookfeet="67" />
+	<npc name="Taya" looktype="1199" lookhead="114" looklegs="125" lookfeet="98" />
 	<npc name="Tefrit" looktype="1199" lookitem="0" lookaddon="0" lookhead="114" lookbody="74" looklegs="10" lookfeet="79" />
 	<npc name="Tehlim" looktype="66" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Telas" looktype="133" lookitem="0" lookaddon="0" lookhead="39" lookbody="0" looklegs="0" lookfeet="76" />
@@ -963,12 +1016,15 @@
 	<npc name="The Oracle" looktype="0" lookitem="2031" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="The Orc King" looktype="238" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="The Queen Of The Banshees" looktype="78" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+	<npc name="The Silent Oarsman" looktype="18" />
 	<npc name="Theodore Loveless" looktype="132" lookitem="0" lookaddon="0" lookhead="19" lookbody="95" looklegs="76" lookfeet="114" />
 	<npc name="Thomas" looktype="128" lookitem="0" lookaddon="0" lookhead="116" lookbody="11" looklegs="100" lookfeet="76" />
 	<npc name="Thorgrin" looktype="66" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+	<npc name="Thorim" looktype="143" lookaddons="1" lookhead="97" lookbody="95" looklegs="58" lookfeet="38" />
 	<npc name="Thorwulf" looktype="143" lookitem="0" lookaddon="0" lookhead="3" lookbody="58" looklegs="97" lookfeet="116" />
 	<npc name="Tibra" looktype="138" lookitem="0" lookaddon="0" lookhead="41" lookbody="92" looklegs="90" lookfeet="95" />
 	<npc name="Tigo" looktype="159" lookitem="0" lookaddon="0" lookhead="78" lookbody="6" looklegs="121" lookfeet="120" />
+	<npc name="Tik'hi Tak'he" looktype="1378" lookaddons="3" lookbody="131" looklegs="97" lookfeet="117" />
 	<npc name="Tim, The Guard" looktype="131" lookitem="0" lookaddon="0" lookhead="0" lookbody="19" looklegs="19" lookfeet="19" />
 	<npc name="Timothy" looktype="128" lookitem="0" lookaddon="0" lookhead="58" lookbody="61" looklegs="25" lookfeet="57" />
 	<npc name="Timur" looktype="128" lookitem="0" lookaddon="0" lookhead="0" lookbody="116" looklegs="63" lookfeet="95" />
@@ -992,9 +1048,11 @@
 	<npc name="Tristan" looktype="131" lookitem="0" lookaddon="0" lookhead="79" lookbody="47" looklegs="48" lookfeet="38" />
 	<npc name="Tulf" looktype="71" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Turvy" looktype="139" lookitem="0" lookaddon="0" lookhead="78" lookbody="52" looklegs="100" lookfeet="115" />
+	<npc name="Two Lips" looktype="1762" />
 	<npc name="Tylius" looktype="140" lookitem="0" lookaddon="0" lookhead="60" lookbody="24" looklegs="38" lookfeet="0" />
 	<npc name="Tyrias" looktype="133" lookitem="0" lookaddon="0" lookhead="57" lookbody="113" looklegs="95" lookfeet="113" />
 	<npc name="Ubaid" looktype="51" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+	<npc name="Udu" looktype="1538" lookhead="114" lookbody="95" lookfeet="76" />
 	<npc name="Ukea" looktype="159" lookitem="0" lookaddon="0" lookhead="78" lookbody="39" looklegs="101" lookfeet="58" />
 	<npc name="Ula" looktype="140" lookitem="0" lookaddon="0" lookhead="60" lookbody="24" looklegs="38" lookfeet="0" />
 	<npc name="Ulala" looktype="154" lookitem="0" lookaddon="0" lookhead="57" lookbody="57" looklegs="57" lookfeet="57" />
@@ -1031,6 +1089,7 @@
 	<npc name="Walter Jaeger" looktype="957" lookitem="0" lookaddon="0" lookhead="78" lookbody="5" looklegs="5" lookfeet="115" />
 	<npc name="Walter, The Guard" looktype="131" lookitem="0" lookaddon="0" lookhead="19" lookbody="19" looklegs="38" lookfeet="38" />
 	<npc name="Warbert" looktype="131" lookitem="0" lookaddon="0" lookhead="113" lookbody="113" looklegs="113" lookfeet="115" />
+	<npc name="Wayland Smythers" looktype="133" lookhead="37" looklegs="76" lookfeet="105" />
 	<npc name="Weaponmaster" looktype="140" lookitem="0" lookaddon="0" lookhead="60" lookbody="24" looklegs="38" lookfeet="0" />
 	<npc name="Wentworth" looktype="151" lookitem="0" lookaddon="0" lookhead="97" lookbody="19" looklegs="124" lookfeet="115" />
 	<npc name="Wes the Blacksmith" looktype="128" lookaddons="3" lookhead="114" lookbody="95" looklegs="114" lookfeet="114" />
@@ -1044,6 +1103,7 @@
 	<npc name="Wyat" looktype="129" lookitem="0" lookaddon="0" lookhead="98" lookbody="96" looklegs="95" lookfeet="116" />
 	<npc name="Wyda" looktype="54" lookitem="0" lookaddon="0" lookhead="0" lookbody="119" looklegs="119" lookfeet="126" />
 	<npc name="Wyrdin" looktype="130" lookitem="0" lookaddon="0" lookhead="76" lookbody="77" looklegs="79" lookfeet="115" />
+	<npc name="Wyrdin's Apprentice" looktype="133" lookhead="2" lookbody="20" looklegs="37" lookfeet="57" />
 	<npc name="Xed" looktype="129" lookitem="0" lookaddon="0" lookhead="78" lookbody="36" looklegs="57" lookfeet="97" />
 	<npc name="Xelvar" looktype="70" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Xodet" looktype="130" lookitem="0" lookaddon="0" lookhead="19" lookbody="86" looklegs="87" lookfeet="95" />
@@ -1073,6 +1133,7 @@
 	<npc name="Zizzle" looktype="114" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Zlak" looktype="339" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
 	<npc name="Znozel" looktype="297" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+	<npc name="Zofia Bolter" looktype="140" lookaddons="3" lookhead="50" lookbody="61" looklegs="50" lookfeet="76" />
 	<npc name="Zoltan" looktype="130" lookitem="0" lookaddon="0" lookhead="95" lookbody="94" looklegs="95" lookfeet="76" />
 	<npc name="Zora" looktype="155" lookitem="0" lookaddon="0" lookhead="95" lookbody="21" looklegs="23" lookfeet="114" />
 	<npc name="Ztiss" looktype="340" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
